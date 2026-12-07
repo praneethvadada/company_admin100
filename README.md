@@ -1,16 +1,36 @@
-# company_admin100
+# Flutter Admin App: Clean Architecture with BLoC
 
-A new Flutter project.
+A company administration app built in Flutter using Clean Architecture and BLoC.
 
-## Getting Started
+## Highlights
 
-This project is a starting point for a Flutter application.
+- **Clean Architecture** with separate data, domain and presentation layers
+- **Repository pattern and use cases** to keep business logic independent of the UI and the API
+- **BLoC** (flutter_bloc) for state management and **go_router** for navigation
+- Authentication, profile management and tabbed management screens
+- Excel-based data import and file and image uploads against REST APIs
 
-A few resources to get you started if this is your first Flutter project:
+## Project structure
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```
+lib/
+  core/           shared utilities
+  data/           data sources, models, repository implementations
+  domain/         entities, repository contracts, use cases
+  presentation/   blocs, pages, widgets
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech stack
+
+Flutter, Dart, flutter_bloc, go_router, Provider, http, shared_preferences, excel, file_picker, image_picker
+
+## Running locally
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Author
+
+**Praneeth Vadada**: [LinkedIn](https://www.linkedin.com/in/praneethvadada/) | [GitHub](https://github.com/praneethvadada)
